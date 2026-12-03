@@ -1,0 +1,22 @@
+
+name: Start Together Watch
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  codespaces: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start existing Codespace
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh codespace start \
+            --codespace verbose-happiness-gxpgjwr6jrxrfwj7r \
+            --repo ki69dd32/pyhel
