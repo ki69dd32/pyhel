@@ -1,0 +1,10 @@
+[
+ {
+  "urls": [
+   "turn:free.expressturn.com:3478",
+   "turn:free.expressturn.com:3478?transport=tcp"
+  ],
+  "username": "000000002111324785",
+  "credential": "OiZj7wftQsY0282G9Q0QFDwVzWs="
+ }
+]
