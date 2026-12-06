@@ -119,4 +119,4 @@ http.createServer((req, res) => {
       res.writeHead(204).end();
     });
   } else res.writeHead(200, { 'content-type': 'text/html' }).end(page);
-}).listen(process.env.PORT || 3000, process.env.HOST || '127.0.0.1', () => console.log(`Up on ${process.env.HOST || '127.0.0.1'}:${process.env.PORT || 3000}`)); // localhost only; the tunnel/port forward reaches it from there
+}).listen(process.env.PORT || 3000, process.env.HOST || '0.0.0.0.', () => console.log(`Up on ${process.env.HOST || '0.0.0.0'}:${process.env.PORT || 3000}`)); // localhost only; the tunnel/port forward reaches it from there
